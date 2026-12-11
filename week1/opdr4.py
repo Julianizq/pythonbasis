@@ -1,0 +1,1 @@
+print ("Naam:\tPython\nVersie:\t3.12")
