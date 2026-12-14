@@ -1,0 +1,6 @@
+getal1 = float (input("vul hier getal1 in: "))
+getal2 = float (input("vul hier getal2 in: "))
+print(getal1 + getal2)
+print(getal1 - getal2)
+print(getal1 * getal2)
+print(getal1 / getal2)

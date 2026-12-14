@@ -1,0 +1,6 @@
+het crasht omdat leeftijd automatisch gezien word als string
+er is nergens op lijn 1 aangegeven dat leeftijd om een getal ging
+dus zal de volgende regel waarbij je duidelijk een getal gebruikt niet werken (om de leeftijd op te tellen)
+
+oplossing lijn1 = leeftijd = int (input ("wat is je leeftijd?"))
+omdat je nu van te voren aangeeft VOORDAT de input komt dat het om een int getal gaat
