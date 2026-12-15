@@ -1,0 +1,4 @@
+bij de statements is het verplicht de identation te gebruiken
+omdat anders weet python niet of de print bijv bedoeld word voor de if statement
+
+het gaat erom dat python dan weet dat er een koppeling zit met de if, elif of else statement bijv

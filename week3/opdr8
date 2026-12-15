@@ -1,0 +1,4 @@
+gelijk aan 8 of hoger dan 8 staat voor goed
+en waarom er 2 regels worden toegepast is omdat je niet else of elif gebruikt
+omdat het cijfer 8 aan beide voorwaarde voldoet en beide de if statement gebruikt
+(dus als het getal boven de 5.5 is print dan uit voldoende) print hij beide teksten uit
